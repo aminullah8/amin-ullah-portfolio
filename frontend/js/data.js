@@ -10,7 +10,7 @@ const D = {
 
   // Paste YOUR Google Apps Script Web App URL here (see docs/BACKEND_SETUP.md).
   // While empty, messages are emailed to you through formsubmit.co.
-  contactEndpoint: "",
+  contactEndpoint: "https://script.google.com/macros/s/AKfycbzU7cD26DSnwwtyAso9NDSEbWUkyZiarJFSA3z_bmmmZbEOI27WUg6dz6ExxkkVgUAo-Q/exec",
 
   roles: ["Data Analyst", "SQL Developer", "Power BI Analyst"],
   intro: "Hello! I'm Amin Ullah, a passionate and motivated Data Science student with a strong interest in technology, data analysis and problem solving.",
