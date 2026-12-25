@@ -3,8 +3,8 @@ const D = {
   name: "Amin Ullah",
   role: "Data Analyst",
   email: "aminullahds6@gmail.com",
-  phone: "0302 3294894",
-  wa: "923023294894",
+  phone: "0322 3294811",
+  wa: "923223294811",
   github: "https://github.com/aminullah8",
   resume: "assets/docs/Amin_Ullah_Resume.pdf?v=3",
 
